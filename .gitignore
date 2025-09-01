@@ -1,0 +1,17 @@
+# Archivos del sistema
+.DS_Store
+*.log
+
+# Archivos de entornos de desarrollo
+.idea/
+*.iml
+nbproject/
+build.xml
+
+# Archivos compilados
+out/
+build/
+*.class
+
+# Archivos de NetBeans
+test/
